@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/Ecran.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/Ecran.java" />
+              <option name="originalContent" value="package org.Enset.Mabchour;&#10;&#10;public class Ecran implements Vga {&#10;    private String lastPrinted;&#10;&#10;    @Override&#10;    public void print(String data) {&#10;        this.lastPrinted = data;&#10;        System.out.println(&quot;Ecran prints: &quot; + data);&#10;    }&#10;&#10;    public String getLastPrinted() {&#10;        return lastPrinted;&#10;    }&#10;}&#10;&#10;" />
+              <option name="updatedContent" value="package org.Enset.Mabchour;&#10;&#10;// Deprecated placeholder: real Ecran implementation is in package org.Enset.Mabchour.devices.vga.Ecran&#10;// Kept intentionally empty to avoid duplicate/conflicting class definitions." />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/Hdmi.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/Hdmi.java" />
+              <option name="originalContent" value="&#10;" />
+              <option name="updatedContent" value="package org.Enset.Mabchour;&#10;&#10;// Deprecated placeholder: real Hdmi interface is in org.Enset.Mabchour.interfaces.Hdmi&#10;// See src/main/java/org/Enset/Mabchour/interfaces/Hdmi.java&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/HdmiVgaAdapter.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/HdmiVgaAdapter.java" />
+              <option name="originalContent" value="&#10;" />
+              <option name="updatedContent" value="package org.Enset.Mabchour;&#10;&#10;// Deprecated placeholder: real HdmiVgaAdapter is in org.Enset.Mabchour.adapters.HdmiVgaAdapter&#10;// See src/main/java/org/Enset/Mabchour/adapters/HdmiVgaAdapter.java" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/HdmiVgaAdapterH.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/HdmiVgaAdapterH.java" />
+              <option name="originalContent" value="package org.Enset.Mabchour;&#10;&#10;public interface Vga {&#10;    void print(String data);&#10;}&#10;&#10;&#10;" />
+              <option name="updatedContent" value="package org.Enset.Mabchour;&#10;&#10;// Deprecated placeholder: real HdmiVgaAdapterH is in org.Enset.Mabchour.adapters.HdmiVgaAdapterH&#10;// See src/main/java/org/Enset/Mabchour/adapters/HdmiVgaAdapterH.java" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/SuperVP.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/SuperVP.java" />
+              <option name="originalContent" value="&#10;" />
+              <option name="updatedContent" value="package org.Enset.Mabchour;&#10;&#10;// Deprecated placeholder: real SuperVP is in org.Enset.Mabchour.devices.hdmi.SuperVP&#10;// See src/main/java/org/Enset/Mabchour/devices/hdmi/SuperVP.java&#10;&#10;public class SuperVP implements Hdmi, Vga {&#10;    private byte[] lastViewed;&#10;    private String lastPrinted;&#10;&#10;    @Override&#10;    public void view(byte[] data) {&#10;        this.lastViewed = data;&#10;        System.out.println(&quot;SuperVP viewing (as string): &quot; + new String(data));&#10;    }&#10;&#10;    @Override&#10;    public void print(String data) {&#10;        this.lastPrinted = data;&#10;        System.out.println(&quot;SuperVP prints: &quot; + data);&#10;    }&#10;&#10;    public byte[] getLastViewed() {&#10;        return lastViewed;&#10;    }&#10;&#10;    public String getLastPrinted() {&#10;        return lastPrinted;&#10;    }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/TV.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/TV.java" />
+              <option name="originalContent" value="&#10;" />
+              <option name="updatedContent" value="package org.Enset.Mabchour;&#10;&#10;// Deprecated placeholder: real TV is in org.Enset.Mabchour.devices.hdmi.TV&#10;// See src/main/java/org/Enset/Mabchour/devices/hdmi/TV.java&#10;&#10;public class TV implements Hdmi {&#10;    private byte[] lastViewed;&#10;&#10;    @Override&#10;    public void view(byte[] data) {&#10;        this.lastViewed = data;&#10;        System.out.println(&quot;TV viewing (as string): &quot; + new String(data));&#10;    }&#10;&#10;    public byte[] getLastViewed() {&#10;        return lastViewed;&#10;    }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/UniteCentre.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/UniteCentre.java" />
+              <option name="originalContent" value="&#10;" />
+              <option name="updatedContent" value="package org.Enset.Mabchour;&#10;&#10;// Deprecated placeholder: real UniteCentre is in org.Enset.Mabchour.core.UniteCentre&#10;// See src/main/java/org/Enset/Mabchour/core/UniteCentre.java&#10;&#10;public class UniteCentre {&#10;    private Vga vga;&#10;&#10;    public void setVga(Vga vga) {&#10;        this.vga = vga;&#10;    }&#10;&#10;    public void print(String data) {&#10;        if (vga == null) {&#10;            throw new IllegalStateException(&quot;No VGA device set on UniteCentre&quot;);&#10;        }&#10;        vga.print(data);&#10;    }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/Vga.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/Vga.java" />
+              <option name="updatedContent" value="package org.Enset.Mabchour;&#10;&#10;// Deprecated placeholder: real Vga interface is in org.Enset.Mabchour.interfaces.Vga&#10;// See src/main/java/org/Enset/Mabchour/interfaces/Vga.java&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/VideoProjecteur.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/Enset/Mabchour/VideoProjecteur.java" />
+              <option name="originalContent" value="&#10;" />
+              <option name="updatedContent" value="package org.Enset.Mabchour;&#10;&#10;// Deprecated placeholder: real VideoProjecteur is in org.Enset.Mabchour.devices.vga.VideoProjecteur&#10;// See src/main/java/org/Enset/Mabchour/devices/vga/VideoProjecteur.java&#10;&#10;public class VideoProjecteur implements Vga {&#10;    private String lastPrinted;&#10;&#10;    @Override&#10;    public void print(String data) {&#10;        this.lastPrinted = data;&#10;        System.out.println(&quot;VideoProjecteur prints: &quot; + data);&#10;    }&#10;&#10;    public String getLastPrinted() {&#10;        return lastPrinted;&#10;    }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
